@@ -1,4 +1,4 @@
-# it-support-portfolio
+IT Support Portfolio: Automated & Manual User Provisioning Case Study
 📋 Project Overview
 This project demonstrates standard enterprise IT operations workflow for onboarding a new employee. It showcases the lifecycle of an incoming Help Desk ticket—from initial intake to directory account creation and role-based access control (RBAC) group provisioning.
 
